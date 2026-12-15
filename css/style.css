@@ -1,0 +1,136 @@
+
+/* SHELLTER COLOR PALETTE */
+:root {
+    --deep-green: #164A41;
+    --sage: #A3BFA8;
+    --seafoam: #DDEBE2;
+    --cream: #F5F1E8;
+    --navy: #183B45;
+}
+
+/* BASIC RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cream);
+    color: var(--navy);
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background-color: var(--deep-green);
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--sage);
+}
+
+/* HOME SECTION */
+.hero {
+    min-height: 80vh;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    background-color: var(--seafoam);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle {
+    color: var(--deep-green);
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 55px;
+    line-height: 1.2;
+    color: var(--deep-green);
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    margin-bottom: 20px;
+}
+
+/* BUTTON */
+.hero-button {
+    display: inline-block;
+    background-color: var(--deep-green);
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.hero-button:hover {
+    background-color: #28685B;
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--deep-green);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .hero h2 {
+        font-size: 42px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 60px 6%;
+    }
+
+    .hero h2 {
+        font-size: 36px;
+    }
+}
