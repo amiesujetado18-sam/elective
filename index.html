@@ -10,60 +10,92 @@
     <title>Home | SHELLTER</title>
 
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 
-<body>
+<body class="home-page">
 
-    <header>
-        <h1 class="logo">SHELLTER</h1>
+    <div class="home-stage">
 
-       
-    <button class="menu-toggle" id="menuToggle"
-        aria-label="Toggle navigation"
-        aria-expanded="false">
-    ☰
-    </button>
+        <div class="home-frame">
 
-    <nav id="mainNav">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="issue.html">The Issue</a>
-        <a href="gallery.html">Gallery</a>
-        <a href="contact.html">Take Action</a>
-</nav>
+            <header class="home-header">
 
-    </header>
+                <a href="index.html" class="logo">SHELLTER.</a>
 
-    <main>
-        <section class="hero">
+                <button class="menu-toggle" id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="mainNav">
+                    ☰
+                </button>
 
-            <div class="hero-content">
+                <nav id="mainNav">
+                    <a href="index.html" class="active">HOME</a>
+                    <a href="about.html">ABOUT</a>
+                    <a href="issue.html">THE ISSUE</a>
+                    <a href="gallery.html">GALLERY</a>
+                    <a href="contact.html">TAKE ACTION</a>
+                </nav>
 
-                <p class="subtitle">PAWIKAN CONSERVATION ADVOCACY</p>
+            </header>
 
-                <h2>Every Shell Deserves a Shelter.</h2>
+            <main>
 
-                <p>
-                    Protecting sea turtles starts with awareness,
-                    compassion, and collective action.
-                    Join us in raising awareness and protecting
-                    marine wildlife in Romblon.
-                </p>
+                <section class="home-hero">
 
-                <a href="about.html" class="hero-button">
-                    Discover Our Advocacy
-                </a>
+                    <div class="home-hero-content">
 
-            </div>
+                        <p class="home-label">
+                            PAWIKAN CONSERVATION ADVOCACY
+                        </p>
 
-        </section>
-    </main>
+                        <h1>
+                            EVERY SHELL<br>
+                            DESERVES A<br>
+                            SHELTER.
+                        </h1>
 
-    <footer>
+                        <p class="home-description">
+                            Our oceans are home to extraordinary life.
+                            Let's protect sea turtles through awareness,
+                            compassion, and collective action.
+                        </p>
+
+                        <a href="about.html" class="home-button">
+                            DISCOVER OUR ADVOCACY
+                            <span>→</span>
+                        </a>
+
+                        <p class="home-small-text">
+                            PROTECT MARINE LIFE. PRESERVE OUR FUTURE.
+                        </p>
+
+                    </div>
+
+                    <div class="home-hero-image">
+                        <img
+                            src="assets/images/pawikan.jpeg"
+                            alt="Sea turtle swimming in the ocean">
+                    </div>
+
+                </section>
+
+                <div class="home-bottom">
+                    <span>01 / 05</span>
+                    <span>EVERY SHELL DESERVES A SHELTER.</span>
+                    <span>ROMBLON, PHILIPPINES</span>
+                </div>
+
+            </main>
+
+        </div>
+
+    </div>
+
+    <footer class="home-footer">
         <p>&copy; 2026 SHELLTER. Every Shell Deserves a Shelter.</p>
     </footer>
 
-    <script src="js/script.js"></script>
-    
 </body>
 </html>

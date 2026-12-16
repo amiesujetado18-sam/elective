@@ -4,76 +4,120 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn how to support pawikan conservation through SHELLTER.">
     <title>Take Action | SHELLTER</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
 
-    <header>
-        <h1 class="logo">SHELLTER</h1>
+<header>
+    <a href="index.html" class="logo">SHELLTER.</a>
 
-       <button class="menu-toggle" id="menuToggle"
+    <button class="menu-toggle" id="menuToggle"
         aria-label="Toggle navigation"
-        aria-expanded="false">
-    ☰
-    </button>
+        aria-expanded="false"
+        aria-controls="mainNav">☰</button>
 
     <nav id="mainNav">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="issue.html">The Issue</a>
-        <a href="gallery.html">Gallery</a>
-        <a href="contact.html">Take Action</a>
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="issue.html">THE ISSUE</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="contact.html" class="active">TAKE ACTION</a>
     </nav>
-    </header>
+</header>
 
-    <main>
-        <section class="hero">
-            <div class="hero-content">
+<main>
 
-                <p class="subtitle">BE PART OF THE CHANGE</p>
+    <section class="contact-intro">
+        <p class="subtitle">BE PART OF THE CHANGE</p>
 
-                <h2>Take Action for Pawikans</h2>
+        <h1>Make Your Actions Matter.</h1>
 
-                <p>
-                    Protecting sea turtles begins with small,
-                    meaningful actions. Learn, share awareness,
-                    and help keep our oceans clean.
-                </p>
+        <p>
+            Protecting sea turtles begins with small,
+            meaningful actions. Learn, share awareness,
+            and help keep our oceans clean.
+        </p>
+    </section>
 
-                <h3>Get in Touch</h3>
+    <section class="contact-section">
 
-                <form id="contactForm">
+        <div class="contact-info">
 
-                    <label for="name">Full Name</label>
-                    <input type="text" id="name" name="name"
-                           placeholder="Enter your name" required>
+            <p class="subtitle">HOW YOU CAN HELP</p>
+            <h2>Every Action Counts.</h2>
 
-                    <label for="email">Email Address</label>
-                    <input type="email" id="email" name="email"
-                           placeholder="Enter your email" required>
+            <p>
+                You don't need to do something big to make
+                a difference. Simple everyday actions can
+                help protect our marine environment.
+            </p>
 
-                    <label for="message">Your Message</label>
-                    <textarea id="message" name="message"
-                              placeholder="Write your message"
-                              required></textarea>
+            <ul>
+                <li>Reduce single-use plastic consumption.</li>
+                <li>Dispose of waste properly.</li>
+                <li>Keep beaches and coastal areas clean.</li>
+                <li>Respect sea turtles and their habitats.</li>
+                <li>Share conservation awareness with others.</li>
+            </ul>
 
-                    <button type="submit">Send Message</button>
+        </div>
 
-                    <p id="formMessage" aria-live="polite"></p>
+        <div class="contact-form-container">
 
-                </form>
+            <p class="subtitle">SEND US A MESSAGE</p>
+            <h2>Let's Connect.</h2>
 
-            </div>
-        </section>
-    </main>
+            <p>
+                Have a question or message about our advocacy?
+                We'd love to hear from you.
+            </p>
 
-    <footer>
-        <p>&copy; 2026 SHELLTER. Every Shell Deserves a Shelter.</p>
-    </footer>
+            <form id="contactForm">
 
-    <script src="js/script.js"></script>
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name"
+                    placeholder="Enter your name"
+                    autocomplete="name" required>
 
-</body>
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                    placeholder="Enter your email"
+                    autocomplete="email" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message"
+                    rows="5"
+                    placeholder="Write your message"
+                    required></textarea>
+
+                <button type="submit" class="form-button">
+                    Send Message →
+                </button>
+
+                <p id="formMessage"
+                    class="form-message"
+                    aria-live="polite"></p>
+
+            </form>
+
+            <p class="form-note">
+                This is a front-end demonstration form.
+                Messages are not actually sent or stored.
+            </p>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 SHELLTER. Every Shell Deserves a Shelter.</p>
+</footer>
+
+    </body>
 </html>

@@ -1,67 +1,249 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the threats facing sea turtles and learn about the reported mass deaths of pawikans in Romblon.">
     <title>The Issue | SHELLTER</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 
-<body>
+<body class="issue-page">
 
-    <header>
-        <h1 class="logo">SHELLTER</h1>
+<header class="issue-header">
+    <a href="index.html" class="logo">SHELLTER.</a>
 
-        
-<button class="menu-toggle" id="menuToggle"
+    <button class="menu-toggle" id="menuToggle"
         aria-label="Toggle navigation"
-        aria-expanded="false">
-    ☰
-</button>
+        aria-expanded="false"
+        aria-controls="mainNav">☰</button>
 
     <nav id="mainNav">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="issue.html">The Issue</a>
-        <a href="gallery.html">Gallery</a>
-        <a href="contact.html">Take Action</a>
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="issue.html" class="active">THE ISSUE</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="contact.html">TAKE ACTION</a>
     </nav>
+</header>
 
-    </header>
+<main>
 
-    <main>
-        <section class="hero">
-            <div class="hero-content">
+    <!-- ISSUE INTRODUCTION -->
+    <section class="issue-hero">
+        <div class="issue-hero-content">
+            <p class="issue-eyebrow">THE CRISIS BENEATH THE WAVES</p>
 
-                <p class="subtitle">UNDERSTANDING THE PROBLEM</p>
+            <h1>
+                A LIFE
+                <span>WORTH</span>
+                PROTECTING.
+            </h1>
 
-                <h2>Why Do Pawikans Need Protection?</h2>
+            <p>
+                Sea turtles have survived in our oceans for millions
+                of years. Today, however, human activities and
+                environmental threats continue to put their
+                lives and habitats at risk.
+            </p>
 
-                <p>
-                    Sea turtles are important members of marine
-                    ecosystems. However, they face many threats
-                    that put their survival at risk.
-                </p>
+            <a href="#romblon-report" class="issue-button">
+                UNDERSTAND THE ISSUE <span>↓</span>
+            </a>
+        </div>
 
-                <p>
-                    Pollution, plastic waste, accidental capture
-                    in fishing gear, and habitat disturbance are
-                    among the threats that can affect sea turtles.
-                </p>
+        <div class="issue-hero-image">
+            <img src="assets/images/conservation.jpeg"
+                alt="Sea turtle swimming in its marine habitat">
+            <span class="issue-image-label">THE FUTURE OF MARINE LIFE MATTERS</span>
+        </div>
 
-                <p>
-                    Through awareness and responsible actions,
-                    we can help protect these incredible marine animals.
-                </p>
+        <div class="issue-hero-footer">
+            <span>01 — THE ISSUE</span>
+            <span>PAWIKAN CONSERVATION ADVOCACY</span>
+        </div>
+    </section>
 
+
+    <!-- ROMBLON INCIDENT -->
+    <section class="romblon-report" id="romblon-report">
+
+        <div class="report-heading">
+            <p class="issue-eyebrow">A DEVELOPING STORY / ROMBLON, PHILIPPINES</p>
+
+            <h2>
+                An Alarming Loss.
+                <span>Unanswered Questions.</span>
+            </h2>
+
+            <p>
+                A series of sea turtle deaths in Romblon has raised
+                serious concerns among residents, environmental
+                groups, and authorities.
+            </p>
+        </div>
+
+        <div class="report-feature">
+
+            <div class="report-number">
+                <span>REPORTED RECOVERED DEATHS</span>
+                <strong>143</strong>
+                <p>Sea turtles across 10 municipalities</p>
+                <small>As of December 15, 2026 · 5:00 PM</small>
             </div>
-        </section>
-    </main>
 
-    <footer>
-        <p>&copy; 2026 SHELLTER. Every Shell Deserves a Shelter.</p>
-    </footer>
-    
-    <script src="js/script.js"></script>
+            <div class="report-details">
+                <article>
+                    <span>01</span>
+                    <div>
+                        <h3>A Widespread Incident</h3>
+                        <p>
+                            Dead sea turtles were recorded in
+                            different municipalities across
+                            Romblon province.
+                        </p>
+                    </div>
+                </article>
+
+                <article>
+                    <span>02</span>
+                    <div>
+                        <h3>Scientific Investigation</h3>
+                        <p>
+                            Authorities are conducting examinations
+                            and investigating possible factors
+                            behind the deaths.
+                        </p>
+                    </div>
+                </article>
+
+                <article>
+                    <span>03</span>
+                    <div>
+                        <h3>The Cause Remains Unknown</h3>
+                        <p>
+                            No definitive scientific cause has
+                            been established. Possible explanations
+                            must not be treated as confirmed findings.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+        </div>
+
+        <p class="report-source">
+            SOURCE:
+            <a href="https://www.abs-cbn.com/news/regions/2026/12/15/sea-turtle-death-toll-in-romblon-rises-to-143-congress-moves-to-probe-mass-mortality-2144"
+                target="_blank" rel="noopener noreferrer">
+                ABS-CBN NEWS — DECEMBER 15, 2026
+            </a>
+        </p>
+
+    </section>
+
+
+    <!-- THREATS -->
+    <section class="issue-threats">
+
+        <div class="threats-heading">
+            <p class="issue-eyebrow">BEYOND THE HEADLINES</p>
+            <h2>What Puts Pawikans <span>at Risk?</span></h2>
+            <p>
+                While the cause of the Romblon incident remains
+                under investigation, sea turtles face several
+                recognized threats in marine environments.
+            </p>
+        </div>
+
+        <div class="threats-grid">
+
+            <article class="threat-card">
+                <span class="threat-number">01 / POLLUTION</span>
+                <img src="assets/images/ocean.jpeg"
+                    alt="Underwater marine environment">
+                <div>
+                    <h3>Plastic Pollution</h3>
+                    <p>
+                        Sea turtles may mistake plastic waste for
+                        food or become entangled in discarded
+                        fishing lines and other debris.
+                    </p>
+                </div>
+            </article>
+
+            <article class="threat-card">
+                <span class="threat-number">02 / FISHING</span>
+                <img src="assets/images/conservation.jpeg"
+                    alt="Sea turtle in the ocean">
+                <div>
+                    <h3>Fishing Activities</h3>
+                    <p>
+                        Turtles can accidentally become caught
+                        in fishing nets and equipment, which
+                        may cause injuries or drowning.
+                    </p>
+                </div>
+            </article>
+
+            <article class="threat-card">
+                <span class="threat-number">03 / HABITATS</span>
+                <img src="assets/images/pawikan.jpeg"
+                    alt="Sea turtle swimming in open water">
+                <div>
+                    <h3>Habitat Disturbance</h3>
+                    <p>
+                        Coastal development, pollution, and
+                        disturbance of nesting beaches can
+                        affect sea turtles and their reproduction.
+                    </p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- WHY IT MATTERS -->
+    <section class="issue-importance">
+        <div>
+            <p class="issue-eyebrow">WHY IT MATTERS</p>
+            <h2>Protecting Pawikans Means Protecting Our Oceans.</h2>
+        </div>
+
+        <p>
+            Sea turtles are part of healthy marine ecosystems.
+            Their protection is connected to the well-being
+            of ocean habitats and the communities that depend
+            on them. Every effort to reduce pollution and
+            protect marine wildlife matters.
+        </p>
+    </section>
+
+
+    <!-- CALL TO ACTION -->
+    <section class="issue-closing">
+        <p class="issue-eyebrow">THE CHANGE STARTS WITH US</p>
+        <h2>Don't Just Witness.<br><span>Make a Difference.</span></h2>
+        <p>
+            Learn about marine conservation, reduce plastic
+            waste, respect wildlife, and encourage others
+            to protect our oceans.
+        </p>
+        <a href="contact.html" class="issue-button">
+            TAKE ACTION <span>→</span>
+        </a>
+    </section>
+
+</main>
+
+<footer class="issue-footer">
+    <a href="index.html" class="logo">SHELLTER.</a>
+    <p>Every Shell Deserves a Shelter.</p>
+    <span>© 2026 SHELLTER. All rights reserved.</span>
+</footer>
+
 </body>
 </html>
